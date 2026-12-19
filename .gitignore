@@ -1,0 +1,23 @@
+# Upstream Apple ml-flito checkout (cloned separately via ./setup.sh)
+ml-flito/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Environment & local secrets
+.env
+.env.*
+
+# macOS / Editor artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.swp
+*.swo
