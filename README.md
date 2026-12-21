@@ -1,5 +1,7 @@
 # FLiTo Studio
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A minimalist, gallery-style Web UI for single-image-to-3D generation powered by Apple's [FLiTo](https://github.com/apple-aiml-research/ml-flito).
 
 FLiTo Studio wraps the official `ml-flito` FastAPI inference engine **without modifying any upstream files**—serving a full-bleed 3D studio experience at `/` while keeping the original developer interface available at `/classic`.
@@ -148,7 +150,7 @@ Drop any `.png`, `.jpg`, `.jpeg`, or `.webp` image into `web_demo/samples/` and 
 │   │   └── style.css         # Obsidian Dark & Alabaster Light spatial minimalist theme
 │   └── samples/              # Bundled sample images (chair, camera, speaker)
 ├── ml-flito/                 # (gitignored) Upstream Apple ml-flito checkout & checkpoints
-├── LICENSE                   # MIT License for FLiTo Studio code
+├── LICENSE                   # MIT + NO CLAUDE License (MITNC-1.0) for FLiTo Studio code
 └── README.md
 ```
 
@@ -156,7 +158,7 @@ Drop any `.png`, `.jpg`, `.jpeg`, or `.webp` image into `web_demo/samples/` and 
 
 ## Credits & Licensing
 
-- **FLiTo Studio** (`web_demo/`, `start_demo.sh`, `setup.sh`) is released under the [MIT License](LICENSE).
+- **FLiTo Studio** (`web_demo/`, `start_demo.sh`, `setup.sh`) is released under the [MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE).
 - **Inference Engine & Models:** Built on top of Apple's [FLiTo (`apple-aiml-research/ml-flito`)](https://github.com/apple-aiml-research/ml-flito) and [LiTo](https://github.com/apple/ml-lito). Please review Apple's repository `LICENSE`, `LICENSE_MODEL`, and `LICENSE_DATA` before commercial or redistribution use.
 - **Background Removal:** Uses [BRIA RMBG-2.0](https://huggingface.co/briaai/RMBG-2.0) via `ml-flito`, which is licensed for **non-commercial use only**.
 - **3D Rendering:** Powered by [Three.js](https://threejs.org/) and [Spark (`@sparkjsdev/spark`)](https://github.com/sparkjsdev/spark).
